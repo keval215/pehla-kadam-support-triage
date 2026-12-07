@@ -1,0 +1,4 @@
+normalised_text,n_messages,best_guess,status,reason,votes,abstained
+"app band karna padta hai baar baar, video load nahi hota",1,app_problem,low_support,stop rule overruled (opt_out=0.00); only snap voted,"{""snap"": ""app_problem""}",rules
+"messages bhejte raho, mujhe updates chahiye",1,vague,low_support,only snap voted,"{""snap"": ""vague""}",rules
+"payment fail hua, ab mujhe refund do",1,payment_failed,low_support,only rules voted,"{""rules"": ""payment_failed""}",snap

@@ -1,0 +1,297 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Pehla Kadam support pipeline: classify and reply",
+    "quality_profile": "showcase",
+    "output": "docs/diagram/pipeline_diagram.html",
+    "legend": {
+      "entries": {
+        "backend": {
+          "label": "Code step (free)"
+        },
+        "security": {
+          "label": "Gate / policy rule"
+        },
+        "database": {
+          "label": "Data / reply library"
+        },
+        "cloud": {
+          "label": "Paid model API"
+        },
+        "external": {
+          "label": "Customer / person"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "intake",
+      "label": "Intake"
+    },
+    {
+      "id": "classify",
+      "label": "Classify (no generative LLM)"
+    },
+    {
+      "id": "decide",
+      "label": "Decide"
+    },
+    {
+      "id": "reply",
+      "label": "Draft reply"
+    },
+    {
+      "id": "exception",
+      "label": "STOP and human review",
+      "variant": "exception"
+    },
+    {
+      "id": "output",
+      "label": "Output"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p_in",
+      "label": "Read + clean",
+      "fromCol": 0,
+      "toCol": 1
+    },
+    {
+      "id": "p_cls",
+      "label": "Label the intent",
+      "fromCol": 2,
+      "toCol": 3,
+      "variant": "emphasis"
+    },
+    {
+      "id": "p_rep",
+      "label": "Reply + check",
+      "fromCol": 4,
+      "toCol": 5,
+      "variant": "dashed"
+    }
+  ],
+  "mainPath": [
+    "messages",
+    "normalise",
+    "rules",
+    "snap",
+    "vote",
+    "library",
+    "haiku",
+    "results"
+  ],
+  "nodes": [
+    {
+      "id": "messages",
+      "lane": "intake",
+      "col": 0,
+      "type": "external",
+      "label": "WhatsApp messages",
+      "sublabel": "200 rows, Hinglish + English",
+      "width": 150
+    },
+    {
+      "id": "normalise",
+      "lane": "intake",
+      "col": 1,
+      "type": "backend",
+      "label": "Normalise + dedupe",
+      "sublabel": "200 rows to 40 texts",
+      "width": 140
+    },
+    {
+      "id": "rules",
+      "lane": "classify",
+      "col": 2,
+      "type": "backend",
+      "label": "Keyword rules",
+      "sublabel": "regex + negation guard",
+      "tag": "hard STOP rule",
+      "width": 140
+    },
+    {
+      "id": "snap",
+      "lane": "classify",
+      "col": 3,
+      "type": "cloud",
+      "label": "SubQ Snap 1.3",
+      "sublabel": "decision model",
+      "tag": "intent + yes/no flags",
+      "width": 140
+    },
+    {
+      "id": "vote",
+      "lane": "decide",
+      "col": 3,
+      "type": "security",
+      "label": "Vote + gates",
+      "sublabel": "solo conf >= 0.90",
+      "tag": "STOP needs opt_out",
+      "width": 140
+    },
+    {
+      "id": "library",
+      "lane": "reply",
+      "col": 4,
+      "type": "database",
+      "label": "Reply library",
+      "sublabel": "24 situations, Snap picks",
+      "width": 150
+    },
+    {
+      "id": "haiku",
+      "lane": "reply",
+      "col": 5,
+      "type": "cloud",
+      "label": "Claude Haiku 5.5",
+      "sublabel": "fallback writer",
+      "tag": "code checks + Snap check",
+      "width": 150
+    },
+    {
+      "id": "stopreply",
+      "lane": "exception",
+      "col": 2,
+      "type": "security",
+      "label": "STOP reply",
+      "sublabel": "one fixed line only",
+      "width": 140
+    },
+    {
+      "id": "review",
+      "lane": "exception",
+      "col": 4,
+      "type": "external",
+      "label": "Review queue",
+      "sublabel": "a person checks",
+      "icon": "person",
+      "width": 140
+    },
+    {
+      "id": "results",
+      "lane": "output",
+      "col": 5,
+      "type": "database",
+      "label": "Submission files",
+      "sublabel": "8 intents + drafts",
+      "width": 150
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "messages",
+      "to": "normalise"
+    },
+    {
+      "id": "e2",
+      "from": "normalise",
+      "to": "rules",
+      "label": "40 texts"
+    },
+    {
+      "id": "e3",
+      "from": "rules",
+      "to": "snap",
+      "label": "rule vote"
+    },
+    {
+      "id": "e4",
+      "from": "snap",
+      "to": "vote",
+      "label": "intent, conf, flags",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e5",
+      "from": "vote",
+      "to": "library",
+      "label": "1 or 2 intents",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e6",
+      "from": "library",
+      "to": "haiku",
+      "label": "match < 0.40"
+    },
+    {
+      "id": "e7",
+      "from": "haiku",
+      "to": "results",
+      "label": "passes checks",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e8",
+      "from": "library",
+      "to": "results",
+      "label": "match >= 0.40",
+      "role": "branch"
+    },
+    {
+      "id": "e9",
+      "from": "vote",
+      "to": "stopreply",
+      "label": "opt_out >= 0.8",
+      "variant": "security",
+      "role": "branch"
+    },
+    {
+      "id": "e10",
+      "from": "vote",
+      "to": "review",
+      "label": "low support / disagree",
+      "variant": "dashed",
+      "role": "error"
+    },
+    {
+      "id": "e11",
+      "from": "haiku",
+      "to": "review",
+      "label": "fails twice",
+      "variant": "dashed",
+      "role": "error"
+    },
+    {
+      "id": "e12",
+      "from": "stopreply",
+      "to": "results",
+      "variant": "dashed",
+      "role": "branch",
+      "route": "bottom-channel"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Accuracy",
+      "items": [
+        "Main 200: 200/200 match our labels (167 auto, 33 STOP)",
+        "Hard set: 59/62 right, 3 to review, 0 wrong labels slipped through",
+        "Haiku: 7/7 fallback replies accepted (Snap check 0.95 to 1.00)"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Cost at Rs 92 = $1",
+      "items": [
+        "Snap: about Rs 7.70 per 1,000 messages, no dedupe",
+        "Haiku 5.5: about Rs 0.015 per reply, only when the library match is weak",
+        "Main 200 run: Rs 0.31 total; hard set Haiku replies: Rs 0.11"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Why these models",
+      "items": [
+        "Snap beat Sarvam Prism on the hard set (57 vs 56, traps 11 vs 8), with honest confidence",
+        "Haiku 5.5 is the cheapest Claude model and follows the reply policy"
+      ]
+    }
+  ]
+}

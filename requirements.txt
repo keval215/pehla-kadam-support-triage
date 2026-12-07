@@ -1,0 +1,4 @@
+# Python 3.10+
+# Classification uses SubQ Snap over plain HTTPS (standard library), so it needs no package.
+anthropic>=2.17        # Claude Haiku 5.5 reply drafting (--generator claude)
+# sarvamai             # optional: only for --voters prism / clef (Sarvam Prism comparison)

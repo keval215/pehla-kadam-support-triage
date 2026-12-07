@@ -1,0 +1,5 @@
+pipeline/cache/
+outputs/latest/
+__pycache__/
+*.pyc
+.env

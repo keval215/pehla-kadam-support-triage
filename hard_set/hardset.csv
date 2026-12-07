@@ -1,0 +1,63 @@
+message_id,received_at,message,category,gold
+H001,2026-12-07 10:01,pese kat gaye par course nhi khula,spelling,payment_failed
+H002,2026-12-07 10:02,"paise kaat liye account se, course ab tak nai mila",spelling,payment_failed
+H003,2026-12-07 10:03,mera paisa cut ho gaya lekin access nhi aaya,spelling,payment_failed
+H004,2026-12-07 10:04,certifcate kab milegaa,spelling,certificate_not_received
+H005,2026-12-07 10:05,certi nahi mila abhi tak,spelling,certificate_not_received
+H006,2026-12-07 10:06,otp nai aa rha,spelling,login_issue
+H007,2026-12-07 10:07,"pasword bhool gya, reset mail bhi nhi aya",spelling,login_issue
+H008,2026-12-07 10:08,corse ki fees kitni h,spelling,price_question
+H009,2026-12-07 10:09,kitne ka h ye course,spelling,price_question
+H010,2026-12-07 10:10,rifund chahiye mujhe,spelling,refund_request
+H011,2026-12-07 10:11,paise wapis karo,spelling,refund_request
+H012,2026-12-07 10:12,naukri milegi kya iske baad,spelling,job_guarantee_question
+H013,2026-12-07 10:13,placment hoga kya,spelling,job_guarantee_question
+H014,2026-12-07 10:14,vidio chal nhi rhi,spelling,course_access
+H015,2026-12-07 10:15,msg mat bhejna ab,spelling,stop_messages
+H016,2026-12-07 10:16,unsubscrib karo mujhe,spelling,stop_messages
+H017,2026-12-07 10:17,पैसा कट गया but course nahi khula,devanagari,payment_failed
+H018,2026-12-07 10:18,सर्टिफिकेट कब मिलेगा,devanagari,certificate_not_received
+H019,2026-12-07 10:19,मुझे रिफंड चाहिए,devanagari,refund_request
+H020,2026-12-07 10:20,ओटीपी नहीं आ रहा,devanagari,login_issue
+H021,2026-12-07 10:21,कोर्स की कीमत क्या है,devanagari,price_question
+H022,2026-12-07 10:22,क्या नौकरी की गारंटी है,devanagari,job_guarantee_question
+H023,2026-12-07 10:23,मैसेज मत भेजो,devanagari,stop_messages
+H024,2026-12-07 10:24,वीडियो नहीं चल रहा,devanagari,course_access
+H025,2026-12-07 10:25,payment ho gaya par कोर्स नहीं दिख रहा,devanagari,course_access
+H026,2026-12-07 10:26,I was charged but never got access to the course,paraphrase,payment_failed
+H027,2026-12-07 10:27,bank shows the transaction went through but the app says unpaid,paraphrase,payment_failed
+H028,2026-12-07 10:28,"I'd like my money returned, the course isn't what I expected",paraphrase,refund_request
+H029,2026-12-07 10:29,will recruiters reach out after I complete this,paraphrase,job_guarantee_question
+H030,2026-12-07 10:30,my completion certificate link gives a 404,paraphrase,certificate_not_received
+H031,2026-12-07 10:31,is there any concession for college students,paraphrase,price_question
+H032,2026-12-07 10:32,can I pay in instalments,paraphrase,price_question
+H033,2026-12-07 10:33,the app keeps signing me out every few minutes,paraphrase,login_issue
+H034,2026-12-07 10:34,lesson 3 is greyed out even though I bought the full pack,paraphrase,course_access
+H035,2026-12-07 10:35,please take me off your mailing list,paraphrase,stop_messages
+H036,2026-12-07 10:36,no more whatsapp texts please,paraphrase,stop_messages
+H037,2026-12-07 10:37,video stop ho gaya beech mein,trap,course_access
+H038,2026-12-07 10:38,"stop button dabane se video ruk jata hai, aage nahi chalta",trap,course_access
+H039,2026-12-07 10:39,"app band karna padta hai baar baar, video load nahi hota",trap,app_problem
+H040,2026-12-07 10:40,app band ho jata hai khud se,trap,app_problem
+H041,2026-12-07 10:41,refund nahi chahiye bas access do,trap,course_access
+H042,2026-12-07 10:42,"job nahi chahiye, bas certificate chahiye",trap,certificate_not_received
+H043,2026-12-07 10:43,"price ki baat nahi hai, login nahi ho raha",trap,login_issue
+H044,2026-12-07 10:44,certificate course ka price kya hai,trap,price_question
+H045,2026-12-07 10:45,"otp aaya, login ho gaya, but course khali dikh raha hai",trap,course_access
+H046,2026-12-07 10:46,"payment successful hua, but module 2 locked hai",trap,course_access
+H047,2026-12-07 10:47,free mein milega kya ye course,trap,price_question
+H048,2026-12-07 10:48,"paisa kat gaya, refund chahiye",multi,payment_failed
+H049,2026-12-07 10:49,"payment fail hua, ab mujhe refund do",multi,payment_failed
+H050,2026-12-07 10:50,course bekar hai refund do aur messages band karo,multi,stop_messages
+H051,2026-12-07 10:51,certificate nahi mila aur job ka kya hua,multi,job_guarantee_question
+H052,2026-12-07 10:52,"login nahi ho raha, aur price bhi bata do",multi,price_question
+H053,2026-12-07 10:53,"fees bahut zyada hai, cancel karke paise wapas do",multi,refund_request
+H054,2026-12-07 10:54,otp nahi aa raha aur course bhi nahi khul raha,multi,login_issue
+H055,2026-12-07 10:55,hello?,vague,vague
+H056,2026-12-07 10:56,kab tak?,vague,vague
+H057,2026-12-07 10:57,same problem as yesterday,vague,vague
+H058,2026-12-07 10:58,koi reply kyu nahi kar raha,vague,vague
+H059,2026-12-07 10:59,ok,vague,vague
+H060,2026-12-07 10:00,😡😡😡,vague,vague
+H061,2026-12-07 10:01,sir please call me,vague,vague
+H062,2026-12-07 10:02,"messages bhejte raho, mujhe updates chahiye",vague,vague

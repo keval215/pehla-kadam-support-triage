@@ -1,0 +1,201 @@
+message_id,intent,draft_reply
+M001,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M002,job_guarantee_question,"We do not promise a job, placement or internship. The course gives you practical skills, practice and a certificate."
+M003,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M004,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M005,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M006,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M007,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M008,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M009,stop_messages,You have been unsubscribed.
+M010,payment_failed,"Agar paisa debit hua hai to woh 5-7 working days mein automatically wapas aa jayega. Please apna UPI transaction ID bhejiye, hum check karenge."
+M011,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M012,refund_request,"Refund ke liye purchase 7 din ke andar honi chahiye aur 30% se kam course dekha ho. Eligible hain to registered number bhejiye, hum process shuru karenge."
+M013,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M014,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M015,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M016,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M017,payment_failed,Any extra amount debited is reversed automatically within 5-7 working days. Please share both UPI transaction IDs so we can check.
+M018,payment_failed,"If money was debited, it will be reversed automatically within 5-7 working days. Please share your UPI transaction ID so we can check."
+M019,login_issue,App ko latest version par update kijiye aur ek baar logout karke dobara login kijiye. Phir bhi ho to phone model aur registered number bhejiye.
+M020,price_question,"There are no discount codes or student discounts right now. Each course is Rs 249, and Data Analytics Pro is Rs 1,499."
+M021,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M022,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M023,refund_request,"Purchase ke 7 din ke andar aur 30% se kam course dekha ho to full refund milta hai. Warna refund nahi hoga, par hum course switch kar sakte hain."
+M024,price_question,"Abhi EMI available nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M025,price_question,"There are no discount codes or student discounts right now. Each course is Rs 249, and Data Analytics Pro is Rs 1,499."
+M026,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M027,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M028,stop_messages,You have been unsubscribed.
+M029,stop_messages,You have been unsubscribed.
+M030,payment_failed,Any extra amount debited is reversed automatically within 5-7 working days. Please share both UPI transaction IDs so we can check.
+M031,course_access,"Once payment is confirmed, the course shows under 'My Courses'. Please update the app and log in again. If it is still missing, share your registered number and course name."
+M032,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M033,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M034,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M035,price_question,"There are no discount codes or student discounts right now. Each course is Rs 249, and Data Analytics Pro is Rs 1,499."
+M036,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M037,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M038,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M039,login_issue,"Please log in with the same number or email you used to buy the course. If it still says user not found, share that number and we will check."
+M040,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M041,login_issue,"Please use 'Forgot password' and check your spam folder. If the reset email does not arrive, share your registered email and we will help."
+M042,course_access,"Please check your internet and update the app. If the video or audio still fails, share the course and lesson name and we will check."
+M043,stop_messages,You have been unsubscribed.
+M044,stop_messages,You have been unsubscribed.
+M045,login_issue,"Please log in with the same number or email you used to buy the course. If it still says user not found, share that number and we will check."
+M046,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M047,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M048,refund_request,"Refund ke liye purchase 7 din ke andar honi chahiye aur 30% se kam course dekha ho. Eligible hain to registered number bhejiye, hum process shuru karenge."
+M049,certificate_not_received,Sorry about the link. Please share your registered number and we will send a fresh certificate link.
+M050,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M051,stop_messages,You have been unsubscribed.
+M052,login_issue,"Please update the app to the latest version, log out once and log in again. If it continues, share your phone model and registered number."
+M053,payment_failed,"If money was debited, it will be reversed automatically within 5-7 working days. Please share your UPI transaction ID so we can check."
+M054,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M055,payment_failed,"If money was debited, it will be reversed automatically within 5-7 working days. Please share your UPI transaction ID so we can check."
+M056,job_guarantee_question,"We do not promise a job, placement or internship. The course gives you practical skills, practice and a certificate."
+M057,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M058,stop_messages,You have been unsubscribed.
+M059,refund_request,"Purchase ke 7 din ke andar aur 30% se kam course dekha ho to full refund milta hai. Warna refund nahi hoga, par hum course switch kar sakte hain."
+M060,refund_request,"Purchase ke 7 din ke andar aur 30% se kam course dekha ho to full refund milta hai. Warna refund nahi hoga, par hum course switch kar sakte hain."
+M061,course_access,"After payment all modules should unlock. Please update the app and log in again. If it is still locked, share your registered number and the module name."
+M062,price_question,"Abhi EMI available nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M063,certificate_not_received,Sorry about the link. Please share your registered number and we will send a fresh certificate link.
+M064,stop_messages,You have been unsubscribed.
+M065,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M066,job_guarantee_question,"We do not promise a job, placement or internship. The course gives you practical skills, practice and a certificate."
+M067,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M068,refund_request,"Purchase ke 7 din ke andar aur 30% se kam course dekha ho to full refund milta hai. Warna refund nahi hoga, par hum course switch kar sakte hain."
+M069,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M070,stop_messages,You have been unsubscribed.
+M071,payment_failed,Any extra amount debited is reversed automatically within 5-7 working days. Please share both UPI transaction IDs so we can check.
+M072,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M073,login_issue,"Please update the app to the latest version, log out once and log in again. If it continues, share your phone model and registered number."
+M074,stop_messages,You have been unsubscribed.
+M075,price_question,"There are no discount codes or student discounts right now. Each course is Rs 249, and Data Analytics Pro is Rs 1,499."
+M076,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M077,price_question,"There are no discount codes or student discounts right now. Each course is Rs 249, and Data Analytics Pro is Rs 1,499."
+M078,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M079,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M080,payment_failed,"Agar paisa debit hua hai to woh 5-7 working days mein automatically wapas aa jayega. Please apna UPI transaction ID bhejiye, hum check karenge."
+M081,stop_messages,You have been unsubscribed.
+M082,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M083,stop_messages,You have been unsubscribed.
+M084,certificate_not_received,Sorry about the link. Please share your registered number and we will send a fresh certificate link.
+M085,payment_failed,"Pending payments usually update within a few hours. If money was debited and the payment failed, it is reversed within 5-7 working days. Please share your UPI transaction ID."
+M086,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M087,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M088,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M089,course_access,"After payment all modules should unlock. Please update the app and log in again. If it is still locked, share your registered number and the module name."
+M090,login_issue,"Please update the app to the latest version, log out once and log in again. If it continues, share your phone model and registered number."
+M091,course_access,"After payment all modules should unlock. Please update the app and log in again. If it is still locked, share your registered number and the module name."
+M092,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M093,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M094,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M095,course_access,Payment confirm hai to course 'My Courses' mein dikhna chahiye. App update karke dobara login kijiye. Na dikhe to registered number aur course ka naam bhejiye.
+M096,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M097,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M098,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M099,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M100,login_issue,"Please update the app to the latest version, log out once and log in again. If it continues, share your phone model and registered number."
+M101,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M102,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M103,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M104,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M105,stop_messages,You have been unsubscribed.
+M106,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M107,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M108,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M109,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M110,stop_messages,You have been unsubscribed.
+M111,certificate_not_received,Sorry about the link. Please share your registered number and we will send a fresh certificate link.
+M112,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M113,course_access,"After payment all modules should unlock. Please update the app and log in again. If it is still locked, share your registered number and the module name."
+M114,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M115,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M116,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M117,payment_failed,"Pending payments usually update within a few hours. If money was debited and the payment failed, it is reversed within 5-7 working days. Please share your UPI transaction ID."
+M118,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M119,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M120,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M121,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M122,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M123,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M124,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M125,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M126,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M127,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M128,certificate_not_received,Sorry about the link. Please share your registered number and we will send a fresh certificate link.
+M129,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M130,refund_request,"Refund ke liye purchase 7 din ke andar honi chahiye aur 30% se kam course dekha ho. Eligible hain to registered number bhejiye, hum process shuru karenge."
+M131,job_guarantee_question,"We do not promise a job, placement or internship. The course gives you practical skills, practice and a certificate."
+M132,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M133,payment_failed,"If money was debited, it will be reversed automatically within 5-7 working days. Please share your UPI transaction ID so we can check."
+M134,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M135,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M136,stop_messages,You have been unsubscribed.
+M137,payment_failed,"Agar paisa debit hua hai to woh 5-7 working days mein automatically wapas aa jayega. Please apna UPI transaction ID bhejiye, hum check karenge."
+M138,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M139,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M140,refund_request,"Refund ke liye purchase 7 din ke andar honi chahiye aur 30% se kam course dekha ho. Eligible hain to registered number bhejiye, hum process shuru karenge."
+M141,login_issue,"Please use 'Forgot password' and check your spam folder. If the reset email does not arrive, share your registered email and we will help."
+M142,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M143,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M144,course_access,"Please check your internet and update the app. If the video or audio still fails, share the course and lesson name and we will check."
+M145,stop_messages,You have been unsubscribed.
+M146,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M147,course_access,"After payment all modules should unlock. Please update the app and log in again. If it is still locked, share your registered number and the module name."
+M148,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M149,login_issue,"OTP na aaye to 2 minute baad resend kijiye aur network check kijiye. Phir bhi na aaye to registered number bhejiye, hum check karenge."
+M150,course_access,Payment confirm hai to course 'My Courses' mein dikhna chahiye. App update karke dobara login kijiye. Na dikhe to registered number aur course ka naam bhejiye.
+M151,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M152,payment_failed,"Agar paisa debit hua hai to woh 5-7 working days mein automatically wapas aa jayega. Please apna UPI transaction ID bhejiye, hum check karenge."
+M153,course_access,Payment confirm hai to course 'My Courses' mein dikhna chahiye. App update karke dobara login kijiye. Na dikhe to registered number aur course ka naam bhejiye.
+M154,price_question,"Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka hai."
+M155,price_question,"Abhi koi discount code ya student discount nahi hai. Har course Rs 249 ka hai, aur Data Analytics Pro Rs 1,499 ka."
+M156,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M157,payment_failed,"If money was debited, it will be reversed automatically within 5-7 working days. Please share your UPI transaction ID so we can check."
+M158,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M159,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M160,payment_failed,"Agar paisa debit hua hai to woh 5-7 working days mein automatically wapas aa jayega. Please apna UPI transaction ID bhejiye, hum check karenge."
+M161,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M162,refund_request,"Purchase ke 7 din ke andar aur 30% se kam course dekha ho to full refund milta hai. Warna refund nahi hoga, par hum course switch kar sakte hain."
+M163,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M164,login_issue,"Please log in with the same number or email you used to buy the course. If it still says user not found, share that number and we will check."
+M165,login_issue,"Please log in with the same number or email you used to buy the course. If it still says user not found, share that number and we will check."
+M166,payment_failed,"If money was debited, it will be reversed automatically within 5-7 working days. Please share your UPI transaction ID so we can check."
+M167,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M168,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M169,certificate_not_received,"Certificates are issued within 24 hours of passing the final test. If it has been 24 hours, please share your registered number and we will check."
+M170,refund_request,"We give a full refund within 7 days of purchase if under 30% of the course is watched. Otherwise we cannot refund, but we can switch your course."
+M171,login_issue,"Please use 'Forgot password' and check your spam folder. If the reset email does not arrive, share your registered email and we will help."
+M172,stop_messages,You have been unsubscribed.
+M173,login_issue,"Please use 'Forgot password' and check your spam folder. If the reset email does not arrive, share your registered email and we will help."
+M174,payment_failed,"Agar paisa debit hua hai to woh 5-7 working days mein automatically wapas aa jayega. Please apna UPI transaction ID bhejiye, hum check karenge."
+M175,login_issue,"Please log in with the same number or email you used to buy the course. If it still says user not found, share that number and we will check."
+M176,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M177,course_access,"After payment all modules should unlock. Please update the app and log in again. If it is still locked, share your registered number and the module name."
+M178,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M179,stop_messages,You have been unsubscribed.
+M180,stop_messages,You have been unsubscribed.
+M181,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M182,job_guarantee_question,"We do not promise a job, placement or internship. The course gives you practical skills, practice and a certificate."
+M183,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M184,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M185,course_access,Payment confirm hai to course 'My Courses' mein dikhna chahiye. App update karke dobara login kijiye. Na dikhe to registered number aur course ka naam bhejiye.
+M186,login_issue,"Please log in with the same number or email you used to buy the course. If it still says user not found, share that number and we will check."
+M187,refund_request,"Purchase ke 7 din ke andar aur 30% se kam course dekha ho to full refund milta hai. Warna refund nahi hoga, par hum course switch kar sakte hain."
+M188,login_issue,App ko latest version par update kijiye aur ek baar logout karke dobara login kijiye. Phir bhi ho to phone model aur registered number bhejiye.
+M189,course_access,"Please check your internet and update the app. If the video or audio still fails, share the course and lesson name and we will check."
+M190,course_access,"Once payment is confirmed, the course shows under 'My Courses'. Please update the app and log in again. If it is still missing, share your registered number and course name."
+M191,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."
+M192,course_access,Payment confirm hai to course 'My Courses' mein dikhna chahiye. App update karke dobara login kijiye. Na dikhe to registered number aur course ka naam bhejiye.
+M193,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M194,stop_messages,You have been unsubscribed.
+M195,payment_failed,"Pending payments usually update within a few hours. If money was debited and the payment failed, it is reversed within 5-7 working days. Please share your UPI transaction ID."
+M196,certificate_not_received,"Final test pass karne ke 24 ghante mein certificate issue hota hai. 24 ghante ho gaye hon to registered number bhejiye, hum check karenge."
+M197,price_question,"There are no discount codes or student discounts right now. Each course is Rs 249, and Data Analytics Pro is Rs 1,499."
+M198,payment_failed,"If money was debited, it will be reversed automatically within 5-7 working days. Please share your UPI transaction ID so we can check."
+M199,stop_messages,Aapko unsubscribe kar diya gaya hai.
+M200,job_guarantee_question,"Hum job, placement ya internship ka promise nahi karte. Course se aapko practical skills, practice aur certificate milta hai."

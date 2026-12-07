@@ -1,0 +1,63 @@
+normalised_text,intent
+pese kat gaye par course nhi khula,payment_failed
+"paise kaat liye account se, course ab tak nai mila",payment_failed
+mera paisa cut ho gaya lekin access nhi aaya,payment_failed
+certifcate kab milegaa,certificate_not_received
+certi nahi mila abhi tak,certificate_not_received
+otp nai aa rha,login_issue
+"pasword bhool gya, reset mail bhi nhi aya",login_issue
+corse ki fees kitni h,price_question
+kitne ka h ye course,price_question
+rifund chahiye mujhe,refund_request
+paise wapis karo,refund_request
+naukri milegi kya iske baad,job_guarantee_question
+placment hoga kya,job_guarantee_question
+vidio chal nhi rhi,course_access
+msg mat bhejna ab,stop_messages
+unsubscrib karo mujhe,stop_messages
+पैसा कट गया but course nahi khula,payment_failed
+सर्टिफिकेट कब मिलेगा,certificate_not_received
+मुझे रिफंड चाहिए,refund_request
+ओटीपी नहीं आ रहा,login_issue
+कोर्स की कीमत क्या है,price_question
+क्या नौकरी की गारंटी है,job_guarantee_question
+मैसेज मत भेजो,stop_messages
+वीडियो नहीं चल रहा,course_access
+payment ho gaya par कोर्स नहीं दिख रहा,course_access
+i was charged but never got access to the course,payment_failed
+bank shows the transaction went through but the app says unpaid,payment_failed
+"i'd like my money returned, the course isn't what i expected",refund_request
+will recruiters reach out after i complete this,job_guarantee_question
+my completion certificate link gives a 404,certificate_not_received
+is there any concession for college students,price_question
+can i pay in instalments,price_question
+the app keeps signing me out every few minutes,login_issue
+lesson 3 is greyed out even though i bought the full pack,course_access
+take me off your mailing list,stop_messages
+no more whatsapp texts,stop_messages
+video stop ho gaya beech mein,course_access
+"stop button dabane se video ruk jata hai, aage nahi chalta",course_access
+"app band karna padta hai baar baar, video load nahi hota",app_problem
+app band ho jata hai khud se,app_problem
+refund nahi chahiye bas access do,course_access
+"job nahi chahiye, bas certificate chahiye",certificate_not_received
+"price ki baat nahi hai, login nahi ho raha",login_issue
+certificate course ka price kya hai,price_question
+"otp aaya, login ho gaya, but course khali dikh raha hai",course_access
+"payment successful hua, but module 2 locked hai",course_access
+free mein milega kya ye course,price_question
+"paisa kat gaya, refund chahiye",payment_failed
+"payment fail hua, ab mujhe refund do",payment_failed
+course bekar hai refund do aur messages band karo,stop_messages
+certificate nahi mila aur job ka kya hua,job_guarantee_question
+"login nahi ho raha, aur price bhi bata do",price_question
+"fees bahut zyada hai, cancel karke paise wapas do",refund_request
+otp nahi aa raha aur course bhi nahi khul raha,login_issue
+hello?,vague
+kab tak,vague
+same problem as yesterday,vague
+koi reply kyu nahi kar raha,vague
+ok,vague
+😡😡😡,vague
+call me,vague
+"messages bhejte raho, mujhe updates chahiye",vague
