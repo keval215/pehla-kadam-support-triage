@@ -3,3 +3,5 @@ outputs/latest/
 __pycache__/
 *.pyc
 .env
+outputs/replay_main/
+outputs/replay_hard/

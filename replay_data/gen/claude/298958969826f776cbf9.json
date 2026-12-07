@@ -1,0 +1,1 @@
+{"reply": "Payment fail hua hai to agar paisa debit hua hai, woh 5-7 working days mein automatically wapas aa jayega. Please apna UPI transaction ID aur registered number bhejiye, hum check karenge.", "source": "llm:claude", "check": 0.9785715341567993, "fails": [], "usage": {"input_tokens": 961, "output_tokens": 77}, "error": null}

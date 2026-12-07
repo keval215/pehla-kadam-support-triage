@@ -49,7 +49,8 @@ pehla_kadam/
 │   ├── score_hardset.py       scores a run per category
 │   └── replies_review.py      prints every drafted reply for reading
 ├── tests/
-│   └── test_pipeline.py       41 offline tests (no network, no keys)
+│   └── test_pipeline.py       43 offline tests (no network, no keys)
+├── replay_data/               saved API responses for --replay (102 Snap answers, 7 Haiku replies)
 ├── outputs/
 │   ├── main_200/              final run on the 200  ← the submission
 │   │   ├── submission_intents.csv   message_id, intent (8 policy labels only)
@@ -65,17 +66,30 @@ pehla_kadam/
 
 ## How to run
 
+### Without API keys (replay mode)
+
+No keys, no credits, no network. `replay_data/` holds the saved Snap answers and Haiku replies from the final runs, so the whole pipeline reruns and reproduces `outputs/` exactly. Python 3.10+ only; nothing to install.
+
+```powershell
+python pipeline/pipeline.py --replay --out outputs/replay_main
+python pipeline/pipeline.py --replay --input hard_set/hardset_input.csv --gold hard_set/hardset_gold.csv --out outputs/replay_hard
+python hard_set/score_hardset.py outputs/replay_hard/results.csv
+python -m unittest discover -s tests
+```
+
+Replay covers only the messages that were saved (the 200 and the 62 hard-set rows). A new message has no saved answer: the keyword rules still run and it goes to the review queue. To classify new messages, use live mode.
+
+### Live mode (with API keys)
+
 ```powershell
 pip install -r requirements.txt
 $env:SUBQ_API_KEY = "<your SubQ key>"
 $env:ANTHROPIC_API_KEY = "<your Anthropic key>"
 python pipeline/pipeline.py --out outputs/main_200
 python pipeline/pipeline.py --input hard_set/hardset_input.csv --gold hard_set/hardset_gold.csv --out outputs/hard_set
-python hard_set/score_hardset.py outputs/hard_set/results.csv
-python -m unittest discover -s tests
 ```
 
-Keys are read from environment variables only; none are stored in the code. API responses are cached under `pipeline/cache/` (not shipped), so a rerun with the same inputs costs nothing. `--generator none` skips Haiku; `--voters snap,prism` adds Sarvam Prism as a second voter.
+Keys are read from environment variables only; none are stored in the code or in `replay_data/`. Live responses are cached under `pipeline/cache/` (not shipped), so a rerun with the same inputs costs nothing. `--generator none` skips Haiku; `--voters snap,prism` adds Sarvam Prism as a second voter.
 
 ---
 

@@ -29,6 +29,10 @@ CACHE = Path(os.environ.get("CACHE_DIR", HERE / "cache")) / "gen"
 POLICY_PATH = Path(os.environ.get("REPLY_POLICY", HERE.parent / "data" / "reply_policy.txt"))
 REPLY_CHECK_TAU = float(os.environ.get("REPLY_CHECK_TAU", "0.70"))
 
+# Replay mode (--replay): replies come only from saved responses, no key, no network.
+REPLAY = False
+USED: set[Path] = set()
+
 CLAUDE_MODEL = "claude-haiku-5-5"
 
 PROMPT_VERSION = "g3"
@@ -82,11 +86,13 @@ class ClaudeGenerator:
     name = "claude"
 
     def __init__(self):
+        self.model = CLAUDE_MODEL
+        if REPLAY:
+            return
         import anthropic  # pip install anthropic
 
         self.anthropic = anthropic
         self.client = anthropic.Anthropic()  # ANTHROPIC_API_KEY, or an `ant auth login` profile
-        self.model = CLAUDE_MODEL
 
     def generate(self, system: str, user: str) -> tuple[str, dict]:
         resp = self.client.messages.create(
@@ -192,8 +198,11 @@ def generate_reply(gen, snap, text: str, topics: list[str], use_cache: bool = Tr
     if "stop_messages" in topics:
         return GenResult(None, "not_generated", error="STOP replies are never generated")
     path = _cache_path(gen, text, topics)
-    if use_cache and path.exists():
+    if (use_cache or REPLAY) and path.exists():
+        USED.add(path)
         return GenResult(**json.loads(path.read_text(encoding="utf-8")))
+    if REPLAY:
+        return GenResult(None, "llm_rejected", error="not in replay data (rerun with API keys)")
     lang = language(text)
     try:
         user = user_prompt(text, topics, lang)

@@ -39,6 +39,7 @@ from rules import apply_rules
 from vote import REVIEW_STATUSES, Decision, best_guess, decide
 
 HERE = Path(__file__).parent
+REPLAY_DIR = HERE.parent / "replay_data"
 
 
 def read_csv(path):
@@ -102,7 +103,16 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="only first N rows (debug)")
     ap.add_argument("--generator", default="claude",
                     help="reply drafting for weak library matches: claude (Haiku 5.5) | none")
+    ap.add_argument("--replay", action="store_true",
+                    help="no keys, no network: use the saved API responses in replay_data/")
+    ap.add_argument("--record-replay", default="",
+                    help="copy the saved responses this run used into DIR (to refresh replay_data/)")
     args = ap.parse_args()
+    if args.replay:
+        providers.REPLAY = generate.REPLAY = True
+        providers.CACHE_DIR = REPLAY_DIR
+        generate.CACHE = REPLAY_DIR / "gen"
+        print(f"replay mode: saved responses from {REPLAY_DIR.name}/, no API calls")
 
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -411,10 +421,22 @@ def main():
         "voters": {v.name: v.model for v in voters}, "tau": args.tau, "flag_high": config.FLAG_HIGH,
         "questions_version": config.QUESTIONS_VERSION,
         "input_tokens": dict(tokens), "ok_calls": dict(calls), "cost": cost, "generation": gen_log,
-        "usd_inr": config.USD_INR,
+        "usd_inr": config.USD_INR, "replay": args.replay,
         "note": "Prices are config.PRICE_PER_1M_INPUT list prices; re-check before quoting. Cached responses count tokens from the original call.",
     }, indent=2))
 
+    if args.record_replay:
+        import shutil
+        dest = Path(args.record_replay)
+        for src in providers.USED | generate.USED:
+            root = generate.CACHE.parent if src.is_relative_to(generate.CACHE.parent) else providers.CACHE_DIR
+            target = dest / src.relative_to(root)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, target)
+        print(f"recorded {len(providers.USED | generate.USED)} saved responses into {dest}/")
+    missing = sum(1 for t in uniques for o in outputs[t] if not o.ok)
+    if args.replay and missing:
+        print(f"replay: {missing} texts had no saved response (new messages need API keys)")
     print(f"wrote {out_dir}/ (results.csv, submission_intents.csv, review_queue.csv, report.md, run_log.json)")
     print("status:", dict(st))
     if review:

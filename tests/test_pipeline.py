@@ -301,5 +301,45 @@ class Parse(unittest.TestCase):
         self.assertIn(parse_answers(answers)[0], config.INTENTS)
 
 
+class Replay(unittest.TestCase):
+    """Replay mode: no keys, no network; saved answers only."""
+
+    def setUp(self):
+        import os
+        import providers
+        import generate
+        self.providers, self.generate = providers, generate
+        self.saved = (providers.REPLAY, generate.REPLAY, os.environ.pop("SUBQ_API_KEY", None))
+        providers.REPLAY = generate.REPLAY = True
+
+    def tearDown(self):
+        import os
+        self.providers.REPLAY, self.generate.REPLAY, key = self.saved
+        if key:
+            os.environ["SUBQ_API_KEY"] = key
+
+    def test_snap_without_key_and_missing_answer(self):
+        v = self.providers.SubqVoter()            # no key needed in replay
+        out = v.run("a message that was never saved 12345")
+        self.assertFalse(out.ok)
+        self.assertIn("replay", out.error)
+
+    def test_saved_answer_is_used(self):
+        import json
+        import tempfile
+        old = self.providers.CACHE_DIR
+        with tempfile.TemporaryDirectory() as d:
+            self.providers.CACHE_DIR = Path(d)
+            v = self.providers.SubqVoter()
+            path = v._cache_path("refund chahiye")
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({"voter": "snap", "model": v.model, "ok": True,
+                                        "intent": "refund_request", "conf": 0.97}))
+            out = v.run("refund chahiye")
+            self.providers.CACHE_DIR = old
+        self.assertTrue(out.ok)
+        self.assertEqual(out.intent, "refund_request")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -23,6 +23,10 @@ import config
 
 CACHE_DIR = Path(os.environ.get("CACHE_DIR", Path(__file__).parent / "cache"))
 
+# Replay mode (--replay): answers come only from saved responses, no keys, no network.
+REPLAY = False
+USED: set[Path] = set()   # saved responses read this run (for --record-replay)
+
 
 @dataclass
 class VoterOutput:
@@ -133,11 +137,15 @@ class Voter:
 
     def run(self, text: str, use_cache: bool = True, retries: int = 3) -> VoterOutput:
         path = self._cache_path(text)
-        if use_cache and path.exists():
+        if (use_cache or REPLAY) and path.exists():
+            USED.add(path)
             d = json.loads(path.read_text())
             out = VoterOutput(**{**d, "cached": True})
             return out
         out = VoterOutput(voter=self.name, model=self.model)
+        if REPLAY:
+            out.error = "not in replay data (rerun with API keys for new messages)"
+            return out
         last = None
         for attempt in range(retries):
             try:
@@ -171,6 +179,8 @@ class SarvamVoter(Voter):
     def __init__(self, name: str, model: str):
         self.name, self.model = name, model
         key = os.environ.get("SARVAM_API_KEY")
+        if REPLAY:
+            return
         if not key:
             raise RuntimeError("SARVAM_API_KEY is not set")
         from sarvamai import SarvamAI  # pip install sarvamai
@@ -194,7 +204,7 @@ class SubqVoter(Voter):
     def __init__(self, model: str | None = None):
         self.model = model or config.SUBQ_MODEL
         self.key = os.environ.get("SUBQ_API_KEY")
-        if not self.key:
+        if not self.key and not REPLAY:
             raise RuntimeError("SUBQ_API_KEY is not set")
 
     def call(self, text):
