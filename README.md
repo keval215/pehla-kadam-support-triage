@@ -2,7 +2,9 @@
 
 Classify 200 Hinglish / English WhatsApp messages into the 8 policy intents and draft a reply for each one under `reply_policy.txt`. **No generative LLM decides the label.** Labels come from keyword rules plus a decision model (SubQ Snap) that answers multiple-choice and yes/no questions with probabilities. A generative model (Claude Haiku 5.5) is used only to write a reply when the reply library has no good match, and every reply it writes is checked before use.
 
-Pipeline diagram: [`docs/diagram/pipeline_diagram.html`](docs/diagram/pipeline_diagram.html). Open it in a browser; it is interactive and works offline.
+![Pehla Kadam support pipeline: intake, keyword rules and SubQ Snap classify, vote and gates decide, reply library with Claude Haiku 5.5 fallback, STOP and review branches, submission files](docs/diagram/pipeline_diagram.svg)
+
+Interactive version (zoom, trace a route, export): download [`docs/diagram/pipeline_diagram.html`](docs/diagram/pipeline_diagram.html) and open it in a browser; it works offline.
 
 ---
 
@@ -57,7 +59,7 @@ pehla_kadam/
 │   │   └── run_log.json             tokens and cost
 │   └── hard_set/              final run on the hard set (+ hardset_report.md, replies_review.md)
 └── docs/
-    ├── diagram/               pipeline diagram (HTML) + its source JSON
+    ├── diagram/               pipeline diagram: SVG (shown above), interactive HTML, source JSON
     └── history/               hard-set report from BEFORE the fixes (kept for the record)
 ```
 
