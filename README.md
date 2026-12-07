@@ -6,7 +6,7 @@ Classify 200 Hinglish / English WhatsApp messages into the 8 policy intents and 
 
 Interactive version (zoom, trace a route, export): download [`docs/diagram/pipeline_diagram.html`](docs/diagram/pipeline_diagram.html) and open it in a browser; it works offline.
 
-**Demo video (77 s):** click the image to open [`docs/demo/pehla_kadam_demo.mp4`](docs/demo/pehla_kadam_demo.mp4). It walks through the pipeline with three real examples, the no-keys replay command, and the results.
+**Demo video (77 s):** click the image to download [`docs/demo/pehla_kadam_demo.mp4`](docs/demo/pehla_kadam_demo.mp4) (2.3 MB, plays in any video player). It walks through the pipeline with three real examples, the no-keys replay command, and the results.
 
 [![Pehla Kadam demo video: pipeline walkthrough with real examples](docs/demo/thumbnail.png)](docs/demo/pehla_kadam_demo.mp4)
 
