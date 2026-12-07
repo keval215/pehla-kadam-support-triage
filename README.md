@@ -6,6 +6,10 @@ Classify 200 Hinglish / English WhatsApp messages into the 8 policy intents and 
 
 Interactive version (zoom, trace a route, export): download [`docs/diagram/pipeline_diagram.html`](docs/diagram/pipeline_diagram.html) and open it in a browser; it works offline.
 
+**Demo video (77 s):** click the image to open [`docs/demo/pehla_kadam_demo.mp4`](docs/demo/pehla_kadam_demo.mp4). It walks through the pipeline with three real examples, the no-keys replay command, and the results.
+
+[![Pehla Kadam demo video: pipeline walkthrough with real examples](docs/demo/thumbnail.png)](docs/demo/pehla_kadam_demo.mp4)
+
 ---
 
 ## Results at a glance
@@ -60,6 +64,7 @@ pehla_kadam/
 │   │   └── run_log.json             tokens and cost
 │   └── hard_set/              final run on the hard set (+ hardset_report.md, replies_review.md)
 └── docs/
+    ├── demo/                  demo video (MP4), its thumbnail, and make_demo.py that renders it
     ├── diagram/               pipeline diagram: SVG (shown above), interactive HTML, source JSON
     └── history/               hard-set report from BEFORE the fixes (kept for the record)
 ```
